@@ -1,0 +1,6 @@
+{
+  "name": "CPU Scheduling Visualizer & AI System",
+  "description": "An interactive, full-stack CPU scheduling simulation tool and AI course assistant for operating systems coursework.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
